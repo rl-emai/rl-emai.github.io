@@ -1,10 +1,8 @@
 title: RL EMAI
 description: Course website for Introduction to Reinforcement Learning
-theme: just-the-docs
+theme: just-the-docs  # do not change the version
 
-# Site title for the header
-site_title: RL EMAI
-
+baseurl: ""
 url: https://rl-emai.github.io
 
 # Enable or disable the site search
@@ -13,17 +11,38 @@ search_enabled: true
 # Aux links for the upper right navigation
 # aux_links:
 
-# Color scheme currently only supports "light" (default) and "dark"
-color_scheme: light
+# Color scheme - using custom color scheme
+color_scheme: custom_color_scheme
 
 # Set a path/url to a logo that will be displayed instead of the title
 # logo: 
 
 # Footer content
-footer_content: "Built with <a href='https://just-the-docs.github.io/just-the-docs/'>Just the Docs</a>"
+footer_content: false
 
 # GitHub repository (optional)
 github_repo: "rl-emai/rl-emai.github.io"
 
 # Enable or disable heading anchors
-heading_anchors: true
+heading_anchors: false
+
+plugins:
+  - jekyll-feed
+
+# Define Jekyll collections
+collections:
+  pages:
+    permalink: "/:collection/:path/"
+    output: true
+  course-material:
+    permalink: "/:collection/:path/"
+    output: true
+
+just_the_docs:
+  # Define which collections are used in just-the-docs
+  collections:
+    pages:
+       name: Pages
+       
+    course-material:
+      name: Course Material

@@ -1,0 +1,66 @@
+<!-- MathJax -->
+<!-- http://docs.mathjax.org/en/latest/web/start.html -->
+<!-- http://docs.mathjax.org/en/latest/web/configuration.html#web-configuration -->
+<!-- http://docs.mathjax.org/en/latest/options/input/tex.html -->
+<!-- http://docs.mathjax.org/en/latest/input/tex/eqnumbers.html -->
+<script>
+  MathJax = {
+      tex: {
+	  inlineMath: [['$', '$'], ['\\(', '\\)']],
+	  processEscapes: true,
+	  tags: 'ams',
+	  macros: {
+	      bbE: '\\mathbb{E}',
+	      bbR: '\\mathbb{R}',
+	      bbN: '\\mathbb{N}',
+	      bbZ: '\\mathbb{Z}',
+	      bbQ: '\\mathbb{Q}',
+	      bbC: '\\mathbb{C}',
+	      bbP: '\\mathbb{P}',
+	      spr: ['\\left(#1\\right)', 1],
+        sbr: ['\\left[#1\\right]', 1]
+	  }
+      }
+  };
+</script>
+<script id="MathJax-script" async
+	src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js">
+</script>
+
+
+<!-- Google fonts -->
+<!-- https://fonts.google.com/specimen/Merriweather?sidebar.open=true&selection.family=Merriweather:wght@400;900 -->
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:wght@400;900&display=swap');
+
+/* Apply Merriweather font to body text */
+body, .main-content {
+  font-family: 'Merriweather', serif !important;
+}
+
+/* Apply Merriweather to headings */
+h1, h2, h3, h4, h5, h6, .site-title {
+  font-family: 'Merriweather', serif !important;
+}
+</style> 
+
+<!-- <style>
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:wght@500&display=swap');
+
+/* Apply EB Garamond font to body text */
+body, .main-content {
+  font-family: 'EB Garamond', serif !important;
+  /* font-optical-sizing: auto; */
+  /* font-weight: 500; */
+  /* font-style: normal; */
+}
+
+/* Apply EB Garamond to headings */
+h1, h2, h3, h4, h5, h6, .site-title {
+  font-family: 'EB Garamond', serif !important;
+  /* font-optical-sizing: auto; */
+  /* font-weight: 500; */
+  /* font-style: normal; */
+}
+
+</style> -->

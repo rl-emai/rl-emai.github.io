@@ -11,12 +11,11 @@ RUN apt-get update && apt-get install -y \
 # Set working directory
 WORKDIR /srv/jekyll
 
-# Copy Gemfile and Gemfile.lock first for better Docker layer caching
-COPY Gemfile Gemfile.lock ./
+# Copy Gemfile first for better Docker layer caching
+COPY Gemfile ./
 
 # Install Ruby dependencies
-RUN bundle config --global frozen 1 && \
-    bundle config --global build.nokogiri --use-system-libraries && \
+RUN bundle config --global build.nokogiri --use-system-libraries && \
     bundle install --without development test
 
 # Copy the rest of the application
