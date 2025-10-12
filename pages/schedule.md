@@ -1,0 +1,13 @@
+---
+layout: page
+title: Schedule
+nav_order: 4
+---
+
+# Schedule
+
+| #  | Date               | Lecture Notes                   | Slides                     | Additional Material |
+|:---|:-------------------|:--------------------------------|:---------------------------|:--------------------|
+| 1. | September 23, 2025 | [Introduction](/lecture-notes/) | [Link](/pages/schedule.md) | [Link](/pages/schedule.md) |
+| 2. | October 7, 2025    | | | |
+| 3. | October 10, 2025   | | | |

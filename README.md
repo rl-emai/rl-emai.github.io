@@ -1,6 +1,6 @@
-# just-the-docs-template
+# RL EMAI
 
-This is a *bare-minimum* template to create a [Jekyll] site that:
+This is a course website for Introduction to Reinforcement Learning that:
 
 - uses the [Just the Docs] theme;
 - can be built and published on [GitHub Pages];
@@ -20,9 +20,9 @@ If you want to maintain your docs in the `docs` directory of an existing project
 
 After completing the creation of your new site on GitHub, update it as needed:
 
-## Replace the content of the template pages
+## Course Content
 
-Update the following files to your own content:
+Update the following files with your course content:
 
 - `index.md` (your new home page)
 - `README.md` (information for those who access your site repo on GitHub)
@@ -91,7 +91,7 @@ Just upload all the files in the directory `_site`.
 
 ## Customization
 
-You're free to customize sites that you create with this template, however you like!
+You're free to customize this course website however you like!
 
 [Browse our documentation][Just the Docs] to learn more about how to use this theme.
 
@@ -153,7 +153,7 @@ The GitHub Actions workflow that builds and deploys your site to Github Pages is
 
 ## Licensing and Attribution
 
-This repository is licensed under the [MIT License]. You are generally free to reuse or extend upon this code as you see fit; just include the original copy of the license (which is preserved when you "make a template"). While it's not necessary, we'd love to hear from you if you do use this template, and how we can improve it for future use!
+This repository is licensed under the [MIT License]. You are generally free to reuse or extend upon this code as you see fit; just include the original copy of the license.
 
 The deployment GitHub Actions workflow is heavily based on GitHub's mixed-party [starter workflows]. A copy of their MIT License is available in [actions/starter-workflows].
 

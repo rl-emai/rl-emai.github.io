@@ -1,8 +1,29 @@
-title: Just the Docs Template
-description: A starter template for a Jeykll site using the Just the Docs theme!
+title: RL EMAI
+description: Course website for Introduction to Reinforcement Learning
 theme: just-the-docs
 
-url: https://just-the-docs.github.io
+# Site title for the header
+site_title: RL EMAI
 
-aux_links:
-  Template Repository: https://github.com/just-the-docs/just-the-docs-template
+url: https://rl-emai.github.io
+
+# Enable or disable the site search
+search_enabled: true
+
+# Aux links for the upper right navigation
+# aux_links:
+
+# Color scheme currently only supports "light" (default) and "dark"
+color_scheme: light
+
+# Set a path/url to a logo that will be displayed instead of the title
+# logo: 
+
+# Footer content
+footer_content: "Built with <a href='https://just-the-docs.github.io/just-the-docs/'>Just the Docs</a>"
+
+# GitHub repository (optional)
+github_repo: "rl-emai/rl-emai.github.io"
+
+# Enable or disable heading anchors
+heading_anchors: true
