@@ -19,6 +19,5 @@ The course covers:
 Use the navigation menu to access:
 
 - **[About](_pages/about.md)**: Course overview, prerequisites, and instructor information.
-- **[Schedule](_pages/lectures.md)**: Course schedule and supplementary materials.
-- **[Assignments](_pages/assignments.md)**: Coursework, deadlines, and project information.
+- **[Schedule](_pages/schedule.md)**: Course schedule and supplementary materials.
 - **[Lecture Notes](_lecture-notes/lecture-notes.md)**: Comprehensive course materials.
